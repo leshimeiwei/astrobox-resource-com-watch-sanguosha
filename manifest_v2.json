@@ -2,7 +2,7 @@
   "item": {
     "id": "com.leshimeiwei.sanguosha",
     "restype": "quick_app",
-    "name": "三国完整版",
+    "name": "三国",
     "description": "75 位武将，六种玩法。可以在五人、八人身份局中布局，也能搭配国战双将，或试试经典 1V1、三人以二打一和斗地主。另有军争、应变、用间可选。\n\n轻点选牌，双击看详情，左右滑动翻看手牌。随时交给 AI 托管，也可以存档续局。支持单机人机对战。",
     "preview": [
       "media/01_超还原.webp",
